@@ -1,0 +1,8 @@
+{
+  "versionCode": 101,
+  "versionName": "1.0.1",
+  "notes": "新增 Mac 静默自动更新（Sparkle）、安卓固定正式签名与应用内一键覆盖升级、开会/投屏自动守护、底部半屏临时控制抽屉、冷静蓝开关与解锁耗时刘海提示。",
+  "apkUrl": "https://github.com/betnevs/MacUnlock-releases/releases/download/v1.0.1/MacUnlockPhone-1.0.1.apk",
+  "sha256": "83c7baa31a4041e7dfe9fcc2426c2b19f28880a5e438bd2930440cfb11541c6d",
+  "sizeBytes": 12111554
+}

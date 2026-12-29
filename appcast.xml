@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>MacUnlock 更新源</title>
+    <link>https://betnevs.github.io/MacUnlock-releases/appcast.xml</link>
+    <description>MacUnlock macOS 官方自动更新通道</description>
+    <language>zh-cn</language>
+    <item>
+      <title>MacUnlock 1.0.1</title>
+      <pubDate>Tue, 29 Dec 2026 08:34:31 +0000</pubDate>
+      <sparkle:version>101</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>新增 Mac 静默自动更新（Sparkle）、安卓固定正式签名与应用内一键覆盖升级、开会/投屏自动守护、底部半屏临时控制抽屉、冷静蓝开关与解锁耗时刘海提示。</p>]]></description>
+      <enclosure
+        url="https://github.com/betnevs/MacUnlock-releases/releases/download/v1.0.1/MacUnlock-1.0.1.zip"
+        length="5277629"
+        type="application/octet-stream"
+        sparkle:edSignature="tvQgaEjbWALjIyuSuy88wsUWBT7UfRzvuXVGgNLne2bdh5FL/DBWfWO8v1GNTjOP5ASg9EJ5uQrLijxBElGzCw=="
+      />
+    </item>
+  </channel>
+</rss>
